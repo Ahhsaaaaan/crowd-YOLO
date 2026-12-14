@@ -2,8 +2,8 @@
 
 A hackathon prototype for real-time crowd monitoring, spatial heatmap generation, zone capacity alerting, and crowd-flow prediction powered by **YOLOv8** and **Flask**.
 
-> **Related Project — [CSRNet-2](https://github.com/Ahhsaaaaan/CSRNet-2):**
-> While `crowd-YOLO` focuses on real-time person detection, quadrant density alerts, and movement-flow tracking, we also built and evaluated a **CSRNet** density-map pipeline ([Ahhsaaaaan/CSRNet-2](https://github.com/Ahhsaaaaan/CSRNet-2)) for heavily congested scenes where bounding-box detectors struggle with severe occlusion.
+> **Related Project — [csrnet-crowd-counting](https://github.com/Ahhsaaaaan/csrnet-crowd-counting):**
+> While `crowd-YOLO` focuses on real-time person detection, quadrant density alerts, and movement-flow tracking, we also built and evaluated a **CSRNet** density-map pipeline ([Ahhsaaaaan/csrnet-crowd-counting](https://github.com/Ahhsaaaaan/csrnet-crowd-counting)) for heavily congested scenes where bounding-box detectors struggle with severe occlusion.
 
 ---
 
