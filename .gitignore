@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+uploads/*
+!uploads/.gitkeep
+*.pt
+*.pth
+*.pth.tar
